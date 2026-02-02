@@ -1,0 +1,68 @@
+2026-01-26T21:22:29.730+08:00  INFO 8208 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : Starting ApiTest using Java 17.0.12 with PID 8208 (started by patricklo in /Users/patricklo/Documents/GitHub/mcp-server-csdn-xfg-mcp-init-template)
+2026-01-26T21:22:29.731+08:00  INFO 8208 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : No active profile set, falling back to 1 default profile: "default"
+2026-01-26T21:22:30.066+08:00  INFO 8208 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : Started ApiTest in 0.472 seconds (process running for 0.826)
+2026-01-26T21:22:30.625+08:00 ERROR 8208 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 接口调用失败，code: 401, message: 
+2026-01-26T21:22:30.626+08:00 ERROR 8208 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 错误信息: {
+  "message":"HMAC signature does not match"
+}
+2026-01-26T21:23:37.927+08:00  INFO 8229 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : Starting ApiTest using Java 17.0.12 with PID 8229 (started by patricklo in /Users/patricklo/Documents/GitHub/mcp-server-csdn-xfg-mcp-init-template)
+2026-01-26T21:23:37.927+08:00  INFO 8229 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : No active profile set, falling back to 1 default profile: "default"
+2026-01-26T21:23:38.298+08:00  INFO 8229 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : Started ApiTest in 0.523 seconds (process running for 1.034)
+2026-01-26T21:24:10.101+08:00 ERROR 8229 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 接口调用失败，code: 401, message: 
+2026-01-26T21:24:10.107+08:00 ERROR 8229 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 错误信息: {
+  "message":"HMAC signature does not match"
+}
+2026-01-26T21:24:19.587+08:00  INFO 8262 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : Starting ApiTest using Java 17.0.12 with PID 8262 (started by patricklo in /Users/patricklo/Documents/GitHub/mcp-server-csdn-xfg-mcp-init-template)
+2026-01-26T21:24:19.588+08:00  INFO 8262 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : No active profile set, falling back to 1 default profile: "default"
+2026-01-26T21:24:19.987+08:00  INFO 8262 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : Started ApiTest in 0.58 seconds (process running for 0.968)
+2026-01-26T21:25:45.797+08:00 ERROR 8262 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 接口调用失败，code: 401, message: 
+2026-01-26T21:25:45.809+08:00 ERROR 8262 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 错误信息: {
+  "message":"HMAC signature does not match"
+}
+2026-01-26T21:36:40.870+08:00  INFO 8503 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : Starting ApiTest using Java 17.0.12 with PID 8503 (started by patricklo in /Users/patricklo/Documents/GitHub/mcp-server-csdn-xfg-mcp-init-template)
+2026-01-26T21:36:40.871+08:00  INFO 8503 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : No active profile set, falling back to 1 default profile: "default"
+2026-01-26T21:36:41.205+08:00  INFO 8503 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : Started ApiTest in 0.462 seconds (process running for 0.822)
+2026-01-26T21:36:41.731+08:00 ERROR 8503 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 接口调用失败，code: 401, message: 
+2026-01-26T21:36:41.732+08:00 ERROR 8503 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 错误信息: {
+  "message":"HMAC signature does not match"
+}
+2026-01-26T21:36:46.055+08:00  INFO 8511 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : Starting ApiTest using Java 17.0.12 with PID 8511 (started by patricklo in /Users/patricklo/Documents/GitHub/mcp-server-csdn-xfg-mcp-init-template)
+2026-01-26T21:36:46.055+08:00  INFO 8511 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : No active profile set, falling back to 1 default profile: "default"
+2026-01-26T21:36:46.387+08:00  INFO 8511 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : Started ApiTest in 0.468 seconds (process running for 0.809)
+2026-01-26T21:37:57.139+08:00 ERROR 8511 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 接口调用失败，code: 401, message: 
+2026-01-26T21:37:57.148+08:00 ERROR 8511 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 错误信息: {
+  "message":"HMAC signature does not match"
+}
+2026-01-26T21:41:11.012+08:00  INFO 8595 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : Starting ApiTest using Java 17.0.12 with PID 8595 (started by patricklo in /Users/patricklo/Documents/GitHub/mcp-server-csdn-xfg-mcp-init-template)
+2026-01-26T21:41:11.013+08:00  INFO 8595 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : No active profile set, falling back to 1 default profile: "default"
+2026-01-26T21:41:11.379+08:00  INFO 8595 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : Started ApiTest in 0.5 seconds (process running for 0.865)
+2026-01-26T21:41:30.667+08:00 ERROR 8595 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 接口调用失败，code: 401, message: 
+2026-01-26T21:41:30.674+08:00 ERROR 8595 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 错误信息: {
+  "message":"HMAC signature does not match"
+}
+2026-01-26T22:16:12.674+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : Starting ApiTest using Java 17.0.12 with PID 9296 (started by patricklo in /Users/patricklo/Documents/GitHub/mcp-server-csdn-xfg-mcp-init-template)
+2026-01-26T22:16:12.675+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : No active profile set, falling back to 1 default profile: "default"
+2026-01-26T22:16:13.055+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : Started ApiTest in 0.525 seconds (process running for 0.85)
+2026-01-26T22:16:13.334+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : ========== 开始测试 IZSXQService.createNote 接口 ==========
+2026-01-26T22:16:13.335+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 步骤1: 准备请求参数
+2026-01-26T22:16:13.335+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 请求内容: text=test
+, imageIds=[]
+2026-01-26T22:16:13.335+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 步骤2: 准备认证信息
+2026-01-26T22:16:13.335+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 步骤3: 准备签名参数
+2026-01-26T22:16:13.336+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 签名参数 - xAduid: 502a67610-e630-4ca4-75f6-df44558913f, xRequestId: d76449135a2940cbadf63f1a366dac70, xTimestamp: 1769436973, xVersion: 2.87.0
+2026-01-26T22:16:13.336+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 步骤4: 调用 IZSXQService.createNote 接口
+2026-01-26T22:16:13.873+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 步骤5: 处理响应结果
+2026-01-26T22:16:13.873+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : ✅ 接口调用成功！
+2026-01-26T22:16:13.874+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 响应状态: succeeded = true
+2026-01-26T22:16:13.874+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 📝 笔记信息:
+2026-01-26T22:16:13.874+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  :   - 笔记ID: 481541848888
+2026-01-26T22:16:13.874+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  :   - 内容: test
+
+2026-01-26T22:16:13.874+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  :   - 创建时间: 2026-01-26T22:16:13.678+0800
+2026-01-26T22:16:13.874+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  :   - 点赞数: 0
+2026-01-26T22:16:13.874+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  :   - 评论数: 0
+2026-01-26T22:16:13.874+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : 👤 作者信息:
+2026-01-26T22:16:13.874+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  :   - 用户ID: 51285454881154
+2026-01-26T22:16:13.874+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  :   - 姓名: patrick lo
+2026-01-26T22:16:13.874+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  :   - 位置: 香港
+2026-01-26T22:16:13.874+08:00  INFO 9296 --- [mcp-server-csdn] [main] c.bugstack.mcp.server.csdn.test.ApiTest  : ========== 测试 IZSXQService.createNote 接口完成 ==========
